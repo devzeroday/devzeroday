@@ -8,11 +8,8 @@
 - 🔧 I like building things from scratch and experimenting with operating systems
 
 ## 🚀 Current Projects:
-- 💬 **[KlovyChat](https://klovy.chat/)** — Modern real-time messaging platform, currently working on frontend.
-- 🖥️ **[NexusOS C#](https://github.com/nexusos-devs/nexusos-csharp)** — Experimental operating system built with C# and Cosmos.
-- 💜 **Grand Theft Auto VI [Playable Version, 15FPS+]** 🩷REPO & Full Tutorial Soon! (3-6 hours 🕒
 - 🎮 **Shadow of Anomaly** — Single-player horror game built in Unity 3D. *(In Development)*
-- 🎮 **Crime Life Stories** - Advanced long-term project very much INSPIRED by GTA Gamestyle. *(In Development)*
+- 🎮 **??????????** - Long-Term 3D Game, inspired by GTA Style. *(In Development)*
 
 ## 📜 Contact Me:
 - **E-Mail:** `dev.zeroday@proton.me`
