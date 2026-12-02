@@ -3,7 +3,7 @@
 
 ## 😀 About Me:
 - 💻 Developer interested in software, web & game development and some low-level stuff
-- 🎮 Creating Games especially 3D in Unity Engine, before I was doing it in Roblox Studio
+- 🎮 Creating Games especially 3D in Unity Engine, (previously in Roblox Studio)
 - 🌐 Building full-stack applications with React, Node.js and much more
 - 🔧 I like building things from scratch and experimenting with operating systems
 
